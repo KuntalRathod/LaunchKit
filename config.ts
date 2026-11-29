@@ -51,7 +51,7 @@ export type {
 export const appConfig = {
   name: "LaunchKit",
   description: "The AI-native SaaS starter kit.",
-  url: "https://launchkit.vercel.app",
+  url: "https://launchkit-topaz.vercel.app",
   github: "https://github.com/KuntalRathod/launchkit",
   creator: {
     name: "Kuntal",

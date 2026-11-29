@@ -5,7 +5,7 @@
 **A Next.js SaaS starter with auth, billing and an AI chat already connected.**
 Clone it, edit one config file, deploy.
 
-[Repository](https://github.com/KuntalRathod/launchkit) · [Deployment guide](DEPLOYMENT.md) · [Changelog](CHANGELOG.md)
+[Live demo](https://launchkit-topaz.vercel.app) · [Repository](https://github.com/KuntalRathod/LaunchKit) · [Deployment guide](DEPLOYMENT.md) · [Changelog](CHANGELOG.md)
 
 ---
 
